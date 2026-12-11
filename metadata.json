@@ -1,0 +1,8 @@
+{
+  "name": "Moon Café — Good Coffee .. Better Mood",
+  "description": "A responsive, interactive static front-end website for Moon Café featuring artisan coffee, sweets, photo gallery, and a multi-format HTML5 Multimedia Studio (.mp3, .wav, .mp4, .webm).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
